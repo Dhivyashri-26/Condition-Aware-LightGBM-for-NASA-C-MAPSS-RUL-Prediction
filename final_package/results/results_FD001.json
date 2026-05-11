@@ -1,0 +1,27 @@
+[
+  {
+    "dataset": "FD001",
+    "model": "lightgbm_improved",
+    "best_rul_cap": 125,
+    "best_params": {
+      "objective": "regression",
+      "n_estimators": 1834,
+      "learning_rate": 0.014782726819980038,
+      "num_leaves": 160,
+      "max_depth": 4,
+      "min_data_in_leaf": 35,
+      "path_smooth": 0.9796916151735613,
+      "feature_fraction": 0.9176368053692547,
+      "bagging_fraction": 0.8024071023561643,
+      "bagging_freq": 5,
+      "lambda_l1": 2.1503166727467917,
+      "lambda_l2": 0.00014735845871179123,
+      "random_state": 42,
+      "n_jobs": -1,
+      "verbosity": -1
+    },
+    "optuna_best_val_nasa": 32987.6864084559,
+    "test_nasa_score": 676.1856596981924,
+    "test_pred_mean": 78.3638357206126
+  }
+]

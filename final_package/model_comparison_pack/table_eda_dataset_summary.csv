@@ -1,0 +1,5 @@
+dataset,train_units,test_units,avg_train_cycles,median_train_cycles,max_train_cycles
+FD001,100,100,206.31,199.0,362
+FD002,260,259,206.76538461538462,199.0,378
+FD003,100,100,247.2,220.5,525
+FD004,249,248,245.97991967871485,234.0,543
